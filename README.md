@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0485-max-consecutive-ones) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0169-majority-element) |
+| [0414-third-maximum-number](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0976-largest-perimeter-triangle) |
