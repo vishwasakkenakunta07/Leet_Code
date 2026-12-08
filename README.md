@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0605-can-place-flowers) |
+| [0643-maximum-average-subarray-i](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0724-find-pivot-index) |
 | [0860-lemonade-change](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0976-largest-perimeter-triangle) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0219-contains-duplicate-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0643-maximum-average-subarray-i) |
 ## Simulation
 |  |
 | ------- |
