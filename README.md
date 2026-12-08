@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0219-contains-duplicate-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0219-contains-duplicate-ii) |
+| [0283-move-zeroes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0605-can-place-flowers) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0763-partition-labels) |
 ## Greedy
