@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0189-rotate-array) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0414-third-maximum-number) |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0976-largest-perimeter-triangle) |
 ## Counting Sort
@@ -180,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
