@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0724-find-pivot-index) |
 | [0860-lemonade-change](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0904-fruit-into-baskets) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0918-maximum-sum-circular-subarray) |
 | [0976-largest-perimeter-triangle](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1004-max-consecutive-ones-iii) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0169-majority-element) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0918-maximum-sum-circular-subarray) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0918-maximum-sum-circular-subarray) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -196,4 +199,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0152-maximum-product-subarray) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
