@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0434-number-of-segments-in-a-string) |
 | [0709-to-lower-case](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0709-to-lower-case) |
 | [0763-partition-labels](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0763-partition-labels) |
+| [0796-rotate-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1108-defanging-an-ip-address) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Z Algorithm
 |  |
