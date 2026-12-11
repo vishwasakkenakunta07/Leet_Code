@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1672-richest-customer-wealth) |
 | [1710-maximum-units-on-a-truck](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1710-maximum-units-on-a-truck) |
 | [1920-build-array-from-permutation](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1920-build-array-from-permutation) |
+| [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 ## Binary Search
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1108-defanging-an-ip-address) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 ## Math
 |  |
 | ------- |
