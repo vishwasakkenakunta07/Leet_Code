@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
+| [3110-score-of-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/3110-score-of-a-string) |
 ## Math
 |  |
 | ------- |
