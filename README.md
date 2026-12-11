@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1710-maximum-units-on-a-truck) |
 | [1816-truncate-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1920-build-array-from-permutation) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 ## Binary Search
 |  |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1816-truncate-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1816-truncate-sentence) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3110-score-of-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/3110-score-of-a-string) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
