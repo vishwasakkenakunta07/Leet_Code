@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1816-truncate-sentence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2299-strong-password-checker-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2299-strong-password-checker-ii) |
+| [2490-circular-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2490-circular-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3110-score-of-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/3110-score-of-a-string) |
