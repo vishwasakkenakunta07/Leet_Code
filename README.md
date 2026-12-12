@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1710-maximum-units-on-a-truck) |
 | [1816-truncate-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1920-build-array-from-permutation) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 ## Binary Search
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1528-shuffle-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1528-shuffle-string) |
 | [1816-truncate-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1816-truncate-sentence) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2299-strong-password-checker-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2299-strong-password-checker-ii) |
 | [2490-circular-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2490-circular-sentence) |
