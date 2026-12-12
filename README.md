@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0561-array-partition) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0434-number-of-segments-in-a-string) |
 | [0709-to-lower-case](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0709-to-lower-case) |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0763-partition-labels](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0763-partition-labels) |
@@ -251,4 +254,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
