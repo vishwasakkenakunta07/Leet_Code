@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0763-partition-labels) |
 | [0977-squares-of-a-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0977-squares-of-a-sorted-array) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0434-number-of-segments-in-a-string) |
+| [0443-string-compression](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0443-string-compression) |
 | [0709-to-lower-case](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0709-to-lower-case) |
 | [0763-partition-labels](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0796-rotate-string) |
