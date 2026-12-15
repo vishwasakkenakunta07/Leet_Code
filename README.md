@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0763-partition-labels) |
+| [0876-middle-of-the-linked-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0876-middle-of-the-linked-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0876-middle-of-the-linked-list) |
 ## Geometry
 |  |
 | ------- |
