@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Geometry
 |  |
@@ -269,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
