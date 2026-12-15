@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1920-build-array-from-permutation) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2678-number-of-senior-citizens) |
 ## Binary Search
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -274,4 +276,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0021-merge-two-sorted-lists) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
