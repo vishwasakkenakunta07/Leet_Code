@@ -8,13 +8,13 @@ class Solution:
             f = f.next.next
 
         prev = None
-        temp = s
+        cur = s
 
-        while temp:
-            next = temp.next
-            temp.next = prev
-            prev = temp
-            temp = next
+        while cur:
+            next = cur.next
+            cur.next = prev
+            prev = cur
+            cur = next
 
         while prev:
             if head.val != prev.val:
