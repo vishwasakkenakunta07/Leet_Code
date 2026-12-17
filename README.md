@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1108-defanging-an-ip-address) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Bracket Sequences
 |  |
