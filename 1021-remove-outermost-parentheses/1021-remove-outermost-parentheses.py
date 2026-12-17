@@ -1,15 +1,15 @@
 class Solution:
     def removeOuterParentheses(self, s: str) -> str:
         ans = ""
-        count = 0
+        c = 0
         for i in s:
-            if (i=='('):
-                count = count + 1
-                if(count>1):
+            if (i == "("):
+                c += 1
+                if c > 1:
                     ans += i
             else:
-                count -= 1
-                if(count>0):
+                c -= 1
+                if c > 0:
                     ans += i
         return ans
         
