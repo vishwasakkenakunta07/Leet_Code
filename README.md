@@ -327,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
@@ -375,8 +376,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
+| [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
+| [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
