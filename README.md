@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0209-minimum-size-subarray-sum) |
+| [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
 | [0389-find-the-difference](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0389-find-the-difference) |
 ## Recursion
 |  |
@@ -369,4 +371,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0155-min-stack) |
+## Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
+## Binary Tree
+|  |
+| ------- |
+| [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
 <!---LeetCode Topics End-->
