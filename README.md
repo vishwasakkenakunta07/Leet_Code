@@ -328,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0199-binary-tree-right-side-view) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
 ## Floyd's Cycle Finding Algorithm
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
 | [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
@@ -387,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0222-count-complete-tree-nodes) |
 | [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
