@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0643-maximum-average-subarray-i) |
+| [0695-max-area-of-island](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0695-max-area-of-island) |
 | [0724-find-pivot-index](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0860-lemonade-change) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1672-richest-customer-wealth) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0210-course-schedule-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0210-course-schedule-ii) |
+| [0695-max-area-of-island](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1992-find-all-groups-of-farmland) |
@@ -421,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/vishwasakkenakunta07/Leet_Code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
